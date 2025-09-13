@@ -33,3 +33,4 @@ CREATE TABLE orders(
 DROP TABLE orders;
 
 DROP DATABASE lab1;
+
