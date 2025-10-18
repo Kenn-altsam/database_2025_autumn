@@ -21,7 +21,7 @@ VALUES (
 
 ALTER TABLE employees ALTER COLUMN first_name SET DEFAULT 'JOHN';
 
-CREATE table employees_archive (LIKE employees including all)
+CREATE table employees_archive (LIKE employees including all);
 
 INSERT INTO employees_archive (SELECT * FROM employees);
 
